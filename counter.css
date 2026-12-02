@@ -1,0 +1,64 @@
+body {
+    background-color: #eef2f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.CounterContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid #0f172a;
+    width: 200px;
+    height: 200px;
+    border-radius: 5%;
+   overflow: hidden;
+    background-color: #1e293b;
+}
+
+.screen {
+    text-align: center;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 2rem;
+    background-color: #e2e8f0;
+    color: #0f172a;
+    width: 200px;
+    height: 50px;
+    line-height: 50px;
+    border-bottom: 2px solid #0f172a;
+}
+
+
+
+.buttons {
+    display: flex;
+    gap: 1rem;
+    color: white;
+    margin-top: auto;
+    margin-bottom: 25px;
+}
+
+
+.button1 {
+    display: flex;
+    background-color: #10b981;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.button2 {
+    display: flex;
+    background-color: #ef4444;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
